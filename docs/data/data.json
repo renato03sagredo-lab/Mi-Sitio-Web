@@ -1,0 +1,166 @@
+{
+    "title": "Renato Sagredo | Desarrollador web y de aplicaciones",
+    "description": "Portafolio de Renato Sagredo: desarrollo web, aplicaciones PWA, automatización con Python y contenido digital. Valparaíso, Chile.",
+    "image": "/avatar_square.jpg",
+    "avatar": "/avatar_square.jpg",
+    "name": "Renato Sagredo",
+    "skill": "Desarrollador web y de aplicaciones",
+    "headline": "Construyo sitios y apps web rápidas, útiles y bien terminadas, de la idea al despliegue.",
+    "location": "Valparaíso, Chile",
+    "availability": "Disponible para proyectos freelance",
+    "media": {
+        "email": "renato03.sagredo@gmail.com",
+        "cv": "/data/cv.pdf",
+        "github": "https://github.com/renato03sagredo-lab",
+        "linkedin": ""
+    },
+    "about": [
+        "Me apasiona la tecnología y tengo claro que los buenos resultados son fruto de la constancia y el esfuerzo.",
+        "Me formo en Ingeniería en Informática en la PUCV y desarrollo productos digitales de punta a punta: sitios web para empresas, aplicaciones web instalables (PWA) que funcionan sin conexión y scripts en Python que automatizan tareas.",
+        "También domino la parte visual y de comunicación (edición de video y contenido para redes sociales), lo que me permite entregar proyectos completos. Busco proyectos y equipos donde aportar soluciones útiles, bien hechas y entregadas a tiempo."
+    ],
+    "languages": [
+        {"name": "Español", "level": "Nativo"},
+        {"name": "Inglés", "level": "Avanzado"}
+    ],
+    "soft_skills": [
+        "Comunicación clara",
+        "Cumplimiento de plazos",
+        "Aprendizaje rápido",
+        "Atención al detalle",
+        "Resolución de problemas",
+        "Trabajo en equipo"
+    ],
+    "technologies": [
+        {"icon": "devicon-c-plain colored", "name": "C"},
+        {"icon": "devicon-python-plain colored", "name": "Python"},
+        {"icon": "devicon-javascript-plain colored", "name": "JavaScript"},
+        {"icon": "devicon-html5-plain colored", "name": "HTML"},
+        {"icon": "devicon-css3-plain colored", "name": "CSS"},
+        {"icon": "devicon-linux-plain", "name": "Linux"},
+        {"icon": "devicon-git-plain colored", "name": "Git"},
+        {"icon": "devicon-github-original", "name": "GitHub"},
+        {"lucide": "sparkles", "name": "IA aplicada"},
+        {"lucide": "smartphone", "name": "PWA"},
+        {"lucide": "clapperboard", "name": "DaVinci Resolve"}
+    ],
+    "projects": [
+        {
+            "icon": "droplets",
+            "title": "PMA: Permisos y Medio Ambiente",
+            "subtitle": "Sitio web corporativo · Proyecto para cliente",
+            "description": "Sitio corporativo para una consultora de ingeniería hidráulica especializada en hidrología, modelación hidráulica y permisos sectoriales ante la DGA para proyectos de minería y energía.",
+            "technologies": [
+                {"icon": "devicon-javascript-plain", "name": "JavaScript"},
+                {"icon": "devicon-html5-plain", "name": "HTML"},
+                {"icon": "devicon-css3-plain", "name": "CSS"}
+            ],
+            "image": "/projects/pma.png",
+            "url": "https://renato03sagredo-lab.github.io/PMA/",
+            "github": "https://github.com/renato03sagredo-lab/PMA"
+        },
+        {
+            "icon": "coffee",
+            "title": "Café Grulla",
+            "subtitle": "App de gestión de ventas · PWA",
+            "description": "Aplicación instalable para gestionar un negocio de café de especialidad: clientes, catálogo, pedidos con varios productos, estado de entrega y pago, y resumen de pendientes. Funciona sin conexión.",
+            "technologies": [
+                {"icon": "devicon-javascript-plain", "name": "JavaScript"},
+                {"icon": "devicon-html5-plain", "name": "HTML"},
+                {"lucide": "smartphone", "name": "PWA"}
+            ],
+            "image": "/projects/cafe-grulla.png",
+            "url": "https://renato03sagredo-lab.github.io/Cafe-Grulla/",
+            "github": "https://github.com/renato03sagredo-lab/Cafe-Grulla"
+        },
+        {
+            "icon": "lightbulb",
+            "title": "Innovaia",
+            "subtitle": "Gestor de ideas con IA · PWA",
+            "description": "Captura ideas en el momento en que surgen y las convierte en proyectos con análisis de viabilidad, costo, timing y público objetivo, apoyándose en IA mediante prompts y respuestas JSON estructuradas.",
+            "technologies": [
+                {"icon": "devicon-javascript-plain", "name": "JavaScript"},
+                {"icon": "devicon-html5-plain", "name": "HTML"},
+                {"lucide": "sparkles", "name": "IA"}
+            ],
+            "image": "/projects/innovaia.png",
+            "url": "https://renato03sagredo-lab.github.io/Innova/",
+            "github": "https://github.com/renato03sagredo-lab/Innova"
+        },
+        {
+            "icon": "timer",
+            "title": "Registro V60",
+            "subtitle": "App de recetas de café filtrado · PWA",
+            "description": "Registro de preparaciones de café: receta, ratio calculado en vivo, riegos con temporizador, cata e historial. 100 % offline, con los datos guardados en el propio dispositivo.",
+            "technologies": [
+                {"icon": "devicon-html5-plain", "name": "HTML"},
+                {"icon": "devicon-javascript-plain", "name": "JavaScript"},
+                {"lucide": "wifi-off", "name": "Offline"}
+            ],
+            "image": "/projects/v60.png",
+            "url": "https://renato03sagredo-lab.github.io/cafe-especialidad/",
+            "github": "https://github.com/renato03sagredo-lab/cafe-especialidad"
+        }
+    ],
+    "services": [
+        {
+            "icon": "code",
+            "title": "Desarrollo web y Python",
+            "subtitle": "Soluciones digitales a medida",
+            "items": [
+                "Sitios web con HTML, CSS y JavaScript",
+                "Apps web instalables (PWA) y offline",
+                "Scripts de automatización y web scraping",
+                "Organización y limpieza de datos"
+            ]
+        },
+        {
+            "icon": "clapperboard",
+            "title": "Edición de video",
+            "subtitle": "Post-producción profesional",
+            "items": [
+                "Edición en DaVinci Resolve: cortes, color, subtítulos",
+                "Formatos para YouTube, Reels y TikTok",
+                "Piezas para publicidad digital",
+                "Entrega en alta resolución y a tiempo"
+            ]
+        },
+        {
+            "icon": "megaphone",
+            "title": "Redes sociales",
+            "subtitle": "Contenido y comunidad",
+            "items": [
+                "Contenido para Instagram, TikTok, Facebook y LinkedIn",
+                "Calendario de publicaciones",
+                "Análisis de métricas y crecimiento",
+                "Creación y mantenimiento de perfiles"
+            ]
+        }
+    ],
+    "experience": [
+        {
+            "icon": "code",
+            "title": "Desarrollador web freelance",
+            "subtitle": "PMA SpA · Consultora de ingeniería hidráulica",
+            "description": "Diseño y desarrollo del sitio corporativo: presentación de servicios técnicos, equipo y contacto, con una experiencia cuidada en escritorio y móvil.",
+            "date": "2026"
+        },
+        {
+            "icon": "briefcase",
+            "title": "Freelancer digital",
+            "subtitle": "Desarrollo, video y redes sociales",
+            "description": "Proyectos para clientes en desarrollo web, automatización con Python, edición de video y gestión de contenido, con trato directo y entregas puntuales.",
+            "date": "Actualidad"
+        }
+    ],
+    "training": [
+        {
+            "icon": "graduation-cap",
+            "title": "Ingeniería en Informática",
+            "subtitle": "Pontificia Universidad Católica de Valparaíso (PUCV)",
+            "description": "Formación en programación, estructuras de datos, sistemas operativos y desarrollo de software, con práctica constante en C, Python y Linux.",
+            "date": "En curso",
+            "certificate": ""
+        }
+    ]
+}
