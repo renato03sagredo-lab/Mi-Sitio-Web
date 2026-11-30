@@ -53,7 +53,6 @@ app.add_page(
     meta=[
         {"property": "og:title", "content": DATA.title},
         {"property": "og:description", "content": DATA.description},
-        {"property": "og:image", "content": DATA.image},
         {"name": "theme-color", "content": "#4f46e5"},
     ],
 )
