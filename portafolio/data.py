@@ -2,6 +2,17 @@ import json
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import reflex as rx
+
+_BASE = rx.config.get_config().frontend_path.rstrip("/")
+
+
+def asset(path: str) -> str:
+    """Antepone la ruta base del sitio (p. ej. /Mi-Sitio-Web) a las imágenes locales."""
+    if path.startswith("/") and not path.startswith(_BASE + "/"):
+        return _BASE + path
+    return path
+
 
 @dataclass
 class Media:

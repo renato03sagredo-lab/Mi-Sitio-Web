@@ -1,6 +1,6 @@
 import reflex as rx
 from portafolio.components.media import media
-from portafolio.data import Data
+from portafolio.data import Data, asset
 from portafolio.styles.styles import ACCENT, Size
 
 AVATAR_SIZE = ["200px", "220px", "280px"]
@@ -44,7 +44,7 @@ def header(data: Data) -> rx.Component:
                 text_align=["center", "center", "left"],
             ),
             rx.image(
-                src=data.avatar,
+                src=asset(data.avatar),
                 alt=f"Foto de {data.name}",
                 width=AVATAR_SIZE,
                 height=AVATAR_SIZE,

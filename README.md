@@ -1,6 +1,6 @@
 # Portafolio · Renato Sagredo
 
-Portafolio personal publicado en **https://renato03sagredo-lab.github.io**
+Portafolio personal publicado en **https://renato03sagredo-lab.github.io/Mi-Sitio-Web/**
 
 Desarrollado con [Python](https://python.org) y [Reflex](https://reflex.dev), exportado como sitio estático (HTML, CSS y JS) y publicado con GitHub Pages.
 

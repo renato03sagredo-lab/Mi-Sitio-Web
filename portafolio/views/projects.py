@@ -2,7 +2,7 @@ import reflex as rx
 from portafolio.components.heading import section
 from portafolio.components.icon_button import icon_button
 from portafolio.components.tech_badge import tech_badge
-from portafolio.data import Info
+from portafolio.data import Info, asset
 from portafolio.styles.styles import CARD_STYLE, IMAGE_HEIGHT
 
 
@@ -12,7 +12,7 @@ def _image(p: Info) -> rx.Component:
     return rx.link(
         rx.box(
             rx.image(
-                src=p.image,
+                src=asset(p.image),
                 alt=f"Captura de {p.title}",
                 width="100%",
                 height=IMAGE_HEIGHT,
