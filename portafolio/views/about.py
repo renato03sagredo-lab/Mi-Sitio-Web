@@ -19,7 +19,7 @@ def about(data: Data) -> rx.Component:
     return section(
         "sobre-mi",
         "Sobre mí",
-        "Tecnología, constancia y trabajo bien hecho",
+        data.about_title,
         rx.grid(
             rx.vstack(
                 *[

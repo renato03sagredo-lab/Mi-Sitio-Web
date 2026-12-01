@@ -61,6 +61,7 @@ class Data:
     location: str
     availability: str
     media: Media
+    about_title: str
     about: list[str]
     languages: list[Language]
     soft_skills: list[str]
